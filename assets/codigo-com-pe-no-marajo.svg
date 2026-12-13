@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="316" viewBox="0 0 1060 316" role="img" aria-labelledby="title desc">
+  <title id="title">André Luiz · Código com pé no Marajó</title>
+  <desc id="desc">Cartaz em papel cru e verde-rio, com uma travessia estilizada entre Salvaterra e Soure, sem escala.</desc>
+  <defs>
+    <pattern id="fibra" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M1 2h.5M7 8h.5m2-5h.5" stroke="#6f5245" stroke-width=".7" stroke-opacity=".16"/></pattern>
+    <pattern id="relevo" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-2 9 9-2M5 11l6-6" fill="none" stroke="#183f38" stroke-width=".6" stroke-opacity=".24"/></pattern>
+    <clipPath id="janela"><rect x="665" y="22" width="373" height="272" rx="4"/></clipPath>
+    <path id="margemA" d="M663 20h156c-24 15-19 35-32 50-16 17-5 34-27 47-18 11-9 28-27 41-13 9 0 24-15 38-20 18-34 36-28 102h-27z"/>
+    <path id="margemB" d="M1050 13v285H850c16-19 5-39 25-51 15-10 11-24 32-37 20-12 10-30 30-42 16-10 8-30 24-41 12-8 9-33 23-46 13-11 21-42 14-68z"/>
+  </defs>
+  <rect x="1" y="1" width="1058" height="314" rx="8" fill="#f5ead5" stroke="#bba88d" stroke-width="2"/>
+  <rect x="2" y="2" width="1056" height="312" rx="7" fill="url(#fibra)"/>
+  <g font-family="Consolas, Menlo, monospace">
+    <rect x="43" y="31" width="37" height="37" rx="3" fill="#183f38"/>
+    <path d="M52 59l5-20 5 20m-8-7h6m6-13v20h7" fill="none" stroke="#f7e6bd" stroke-width="1.6" stroke-linejoin="round"/>
+    <text x="94" y="55" fill="#23463b" font-size="17" font-weight="700" letter-spacing="3">ANDRÉ LUIZ</text>
+    <path d="M46 254H626" stroke="#bea68a" stroke-width="1"/>
+    <text x="46" y="279" fill="#26473d" font-size="15" font-weight="700" letter-spacing="2">DESENVOLVIMENTO DE SISTEMAS</text>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-weight="700" letter-spacing="-2">
+    <text x="41" y="153" fill="#1c332d" font-size="76">Código com pé</text>
+    <text x="42" y="230" fill="#a4442e" font-size="87">no Marajó.</text>
+  </g>
+  <g clip-path="url(#janela)">
+    <rect x="665" y="22" width="373" height="272" fill="#194b43"/>
+    <g fill="none" stroke="#94b0a0" stroke-width="1" opacity=".43">
+      <path d="M776 296c-28-60 8-111 54-149s45-82 48-122"/><path d="M793 296c-22-54 14-108 61-145s45-82 48-124"/><path d="M810 296c-15-52 23-103 68-140s45-81 49-128"/><path d="M832 296c-9-49 26-98 70-132s52-79 51-132"/>
+    </g>
+    <use href="#margemA" fill="#d3b989"/><use href="#margemB" fill="#dfc698"/>
+    <use href="#margemA" fill="url(#relevo)"/><use href="#margemB" fill="url(#relevo)"/>
+    <path d="M758 94c43 13 34-15 74-1 46 17 30 66 63 91" fill="none" stroke="#f3d59a" stroke-width="2.5" stroke-dasharray="4 7" stroke-linecap="round"/>
+    <circle cx="758" cy="94" r="6" fill="#a4442e" stroke="#f5ead5" stroke-width="2"/>
+    <circle cx="895" cy="184" r="6" fill="#a4442e" stroke="#f5ead5" stroke-width="2"/>
+    <g fill="#f5ead5" font-family="Consolas, Menlo, monospace" font-weight="700" font-size="16" letter-spacing=".4">
+      <text x="800" y="63">SOURE</text><text x="776" y="213">SALVATERRA</text>
+    </g>
+    <rect x="665" y="259" width="373" height="35" fill="#123b34"/>
+    <text x="680" y="282" fill="#f7e6bd" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.05">PARACAUARI / CROQUI SEM ESCALA</text>
+  </g>
+</svg>
