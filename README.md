@@ -1,18 +1,20 @@
 # André Luiz
 
-![Banner de André Luiz: Sistemas, dados e automação](./assets/banner-perfil.svg)
+![Código com pé no Marajó. Cartaz ilustrado com um croqui da travessia entre Soure e Salvaterra.](./assets/codigo-com-pe-no-marajo.svg)
 
-Gerente de Desenvolvimento de Sistemas. Trabalho com automação, integrações e dados para operações de estoque e logística.
+Trabalho com desenvolvimento de sistemas no Marajó. Uma pergunta guia meus projetos: **o que alguém vai decidir com o que a tela mostra?**
 
-Nas rotinas que desenvolvo, um relatório só vira indicador depois de conferir o período, a unidade de medida e a origem dos dados. Uso Python, SQL, PostgreSQL, APIs REST e Power BI nesse trabalho.
+No estoque, um saldo errado pode virar uma compra desnecessária. Numa viagem, um horário mal conferido pode fazer alguém perder a conexão entre o barco e o transporte em terra. É por isso que eu começo pela operação e só depois desenho a tela.
 
-![Tecnologias: Python, SQL, PostgreSQL, APIs REST e Power BI](./assets/tecnologias.svg)
+## O que construo em equipe
 
-## Projetos públicos
+- **Estoque e reposição.** Cruzo estoque, vendas e cargas para apoiar a decisão de compra. Se não tenho o saldo da filial na data certa, prefiro deixar a pendência visível a mostrar zero.
+- **Automação de relatórios.** Uso Python para tirar etapas repetitivas da coleta e SQL para conferir o resultado. Quero conseguir apontar qual arquivo entrou, de onde veio e o que foi validado.
+- **Logística e financeiro.** Trabalho na ligação entre a necessidade de uma carga, o planejamento da viagem e as aprovações. Uma viagem pensada ainda não é uma viagem confirmada.
 
-- **[Travel Marajó](https://www.travelmarajo.com/)**: meu site de roteiros e planejamento de viagens para a Ilha do Marajó.
-- **[Marajó: Entre Águas](https://github.com/ScarFaceAndre/GameMaraj-)**: protótipo em Godot 4 inspirado no trajeto entre Soure e Salvaterra, com travessia fluvial, missões e salvamento local. O repositório explica como rodar no computador.
+## Projetos que você pode abrir
 
-O código e os dados dos projetos corporativos ficam fora deste portfólio.
+- **[Travel Marajó](https://www.travelmarajo.com/pt):** meu site de roteiros para a ilha. A ideia do planejador nasceu de uma dúvida de quem viaja daqui: dá tempo de descer do barco e pegar o próximo transporte? Essa parte segue em protótipo.
+- **[Marajó: Entre Águas](https://github.com/ScarFaceAndre/GameMaraj-):** um trecho jogável em Godot 4, inspirado na travessia do Paracauari. Dá para atravessar o rio, fazer missões e salvar o progresso. O repositório explica como rodar.
 
 [LinkedIn](https://www.linkedin.com/in/andr%C3%A9-luiz-854805293/)
