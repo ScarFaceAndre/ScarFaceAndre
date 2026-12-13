@@ -1,16 +1,14 @@
-## Hi there 👋
+# André Luiz
 
-<!--
-**ScarFaceAndre/ScarFaceAndre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gerente de Desenvolvimento de Sistemas. Trabalho com automação, integrações e dados para operações de estoque e logística.
 
-Here are some ideas to get you started:
+Nas rotinas que desenvolvo, um relatório só vira indicador depois de conferir o período, a unidade de medida e a origem dos dados. Uso Python, SQL, PostgreSQL, APIs REST e Power BI nesse trabalho.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos públicos
+
+- **[Travel Marajó](https://www.travelmarajo.com/)**: meu site de roteiros e planejamento de viagens para a Ilha do Marajó.
+- **[Marajó: Entre Águas](https://github.com/ScarFaceAndre/GameMaraj-)**: protótipo em Godot 4 inspirado no trajeto entre Soure e Salvaterra, com travessia fluvial, missões e salvamento local. O repositório explica como rodar no computador.
+
+O código e os dados dos projetos corporativos ficam fora deste portfólio.
+
+[LinkedIn](https://www.linkedin.com/in/andr%C3%A9-luiz-854805293/)
