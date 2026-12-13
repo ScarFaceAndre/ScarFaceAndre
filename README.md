@@ -1,8 +1,12 @@
 # André Luiz
 
+![Banner de André Luiz: Sistemas, dados e automação](./assets/banner-perfil.svg)
+
 Gerente de Desenvolvimento de Sistemas. Trabalho com automação, integrações e dados para operações de estoque e logística.
 
 Nas rotinas que desenvolvo, um relatório só vira indicador depois de conferir o período, a unidade de medida e a origem dos dados. Uso Python, SQL, PostgreSQL, APIs REST e Power BI nesse trabalho.
+
+![Tecnologias: Python, SQL, PostgreSQL, APIs REST e Power BI](./assets/tecnologias.svg)
 
 ## Projetos públicos
 
