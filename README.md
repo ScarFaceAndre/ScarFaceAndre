@@ -1,7 +1,5 @@
 # André Luiz
 
-![Código com pé no Marajó. Cartaz ilustrado com um croqui da travessia entre Soure e Salvaterra.](./assets/codigo-com-pe-no-marajo.svg)
-
 Trabalho com desenvolvimento de sistemas no Marajó. Uma pergunta guia meus projetos: **o que alguém vai decidir com o que a tela mostra?**
 
 No estoque, um saldo errado pode virar uma compra desnecessária. Numa viagem, um horário mal conferido pode fazer alguém perder a conexão entre o barco e o transporte em terra. É por isso que eu começo pela operação e só depois desenho a tela.
